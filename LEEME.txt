@@ -1,0 +1,19 @@
+CLINICAL EXPLORER – UNIANDES (PWA)
+Contenido:
+- index.html: aplicación con planes, guías y rúbricas.
+- manifest.webmanifest: identidad instalable.
+- sw.js: caché para uso sin conexión.
+- icon-192.png e icon-512.png: iconos de la app.
+
+IMPORTANTE:
+Para instalar una PWA, el contenido debe publicarse en una dirección HTTPS (o localhost).
+No basta con abrir index.html desde el almacenamiento del teléfono (file://).
+Una vez publicada y abierta al menos una vez con internet, Chrome puede instalarla y el service worker guardará la aplicación para uso posterior sin conexión.
+
+INSTALACIÓN ANDROID:
+1. Abre la URL HTTPS en Chrome.
+2. Espera a que cargue la aplicación.
+3. Pulsa “Instalar Clinical Explorer” si aparece; o menú ⋮ > Instalar aplicación / Añadir a pantalla de inicio.
+4. Repite en el celular y en la tableta.
+
+La app no envía los datos a un servidor: el contenido está integrado en los archivos de la aplicación.
